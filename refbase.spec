@@ -1,6 +1,6 @@
 %define 	name refbase
 %define		version 0.9.5
-%define release 4
+%define release 5
 
 Summary: 	Web-based, multi-user interface for managing scientific literature & citations
 
@@ -11,7 +11,7 @@ Source0:	http://prdownloads.sourceforge.net/refbase/%{name}-%{version}.tar.bz2
 
 License:	GPLv2+
 Group:		System/Servers
-Url:		https://refbase.sourceforge.net
+Url:		https://refbase.sourceforge.net/
 
 Requires:	bibutils
 Requires:	mysql
